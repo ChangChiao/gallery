@@ -1,0 +1,9 @@
+# only needed for development, not by the website
+.github
+scripts
+tests
+data/light-base.webp
+eslint.config.js
+package.json
+package-lock.json
+README.md
