@@ -22,12 +22,27 @@
 | 作品名稱、作者、年份、媒材、短評 | data/exhibition.json 的 works，改完執行 `npm run readme` |
 | 展覽名稱、標語 | data/exhibition.json 和 index.html 都要改，沒對上測試會提醒 |
 | 換一張作品圖 | 覆蓋 art/ 裡同名的 -1024 和 -2560 兩個檔，長寬比要和原圖相同 |
-| 畫框樣式 | data/scene.json 該作品的 frame，可用的樣式在 src/scene/works.js 的 FRAMES |
+| 畫框樣式 | data/scene.json 該作品的 frame，可用的樣式在 src/frames.js |
 | 介面顏色、版面 | styles/main.css |
 
-### 目前做不到的修改
+## 新增畫作
 
-新增或移除作品、改變掛畫位置或尺寸，都需要重新計算展廳光影（light.webp 和 data/scene.json 是一起算出來的）。產生這兩個檔案的工具不在這個 repo 裡。只改 scene.json 的座標，畫會移動，但牆上的光和影子會留在原地。
+第一次使用前先執行 `npm install`（需要 Node.js 22 以上）。
+
+    npm run add-work -- 照片.jpg --id sunset --title "夕陽" --medium "水彩" --artist "Chiao" --year 2026 --note "短評"
+
+工具會自動找空位、產生兩種尺寸的圖、算好燈光，並更新件數和 README。照片請先裁切到只剩畫作本身。
+
+- 先看會掛在哪裡：加上 `--dry-run`
+- 指定展廳：`--room 2`；畫作長邊（公尺）：`--size 0.6`；畫框：`--frame walnut`；白邊：`--mat 0.06`
+- 看所有空位：`npm run add-work -- --spaces`
+- 看完整說明：`npm run add-work -- --help`
+- 反悔：`npm run remove-work -- sunset`
+
+### 限制
+
+- 原本的 36 件作品不能移除或移動，它們的燈光已經算進 data/light-base.webp，產生它的工具不在這個 repo 裡。換成同長寬比的圖則沒問題。
+- 新作品的燈光是依原圖反推的公式計算，只算直射光，不算在房間裡反彈的微弱光線。
 
 ## 檔案
 
@@ -36,7 +51,9 @@
 - data/exhibition.json：展覽與作品的文字，works 的順序就是參觀順序
 - data/scene.json：烘焙產生的建築、掛畫位置與光影座標，欄位說明在 src/data.js 和 src/scene/charts.js
 - art/：作品圖，-1024 是遠看用，-2560 是湊近看用（較大的那份）
-- light.webp、floor.jpg：展廳光影與地板
+- light.webp、floor.jpg：展廳光影與地板。light.webp 由工具產生，請不要手動修改
+- data/light-base.webp：最初 36 件作品的光影，工具每次都從它重新計算，請保留
+- scripts/：新增、移除作品的工具
 - vendor/：three.js 0.180.0（MIT 授權）
 
 程式在 src/，從 main.js 開始看：
