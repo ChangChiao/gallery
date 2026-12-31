@@ -13,7 +13,9 @@
 
 ## 放到網路上
 
-整個資料夾是靜態網站，不用建置。上傳 index.html、art/、data/、src/、styles/、vendor/、light.webp、floor.jpg 到任何靜態網站空間即可。
+用 Vercel：到 https://vercel.com/new 匯入這個 GitHub repo，設定都用預設值，之後合併到 main 就會自動更新。
+
+也可以手動上傳。整個資料夾是靜態網站，不用建置。上傳 index.html、art/、data/、src/、styles/、vendor/、light.webp、floor.jpg 和 favicon.ico、favicon.svg、apple-touch-icon.png 到任何靜態網站空間即可。
 
 ## 常見的修改
 
@@ -54,6 +56,8 @@
 - light.webp、floor.jpg：展廳光影與地板。light.webp 由工具產生，請不要手動修改
 - data/light-base.webp：最初 36 件作品的光影，工具每次都從它重新計算，請保留
 - scripts/：新增、移除作品的工具
+- favicon.svg、favicon.ico、apple-touch-icon.png：分頁與手機主畫面圖示
+- vercel.json、.vercelignore：Vercel 部署設定
 - vendor/：three.js 0.180.0（MIT 授權）
 
 程式在 src/，從 main.js 開始看：
