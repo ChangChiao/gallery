@@ -14,13 +14,16 @@
     "check:lint": "eslint .",
     "check:imports": "esbuild src/main.js --bundle --format=esm --alias:three=./vendor/three.module.min.js --log-level=warning --outfile=node_modules/.cache/bundle-check.js",
     "check:readme": "node scripts/readme-table.js --check",
-    "check": "npm run check:format && npm run check:lint && npm run check:imports && npm run check:readme && npm test"
+    "check": "npm run check:format && npm run check:lint && npm run check:imports && npm run check:readme && npm test",
+    "add-work": "node scripts/add-work.js",
+    "remove-work": "node scripts/remove-work.js"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
-    "prettier": "^3.10.3"
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6"
   }
 }
