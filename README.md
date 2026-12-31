@@ -13,20 +13,62 @@
 
 ## 放到網路上
 
-整個資料夾是靜態網站，不用建置，可以直接上傳到任何靜態網站空間。
+整個資料夾是靜態網站，不用建置。上傳 index.html、art/、data/、src/、styles/、vendor/、light.webp、floor.jpg 到任何靜態網站空間即可。
+
+## 常見的修改
+
+| 想改什麼 | 改哪裡 |
+|---|---|
+| 作品名稱、作者、年份、媒材、短評 | data/exhibition.json 的 works，改完執行 `npm run readme` |
+| 展覽名稱、標語 | data/exhibition.json 和 index.html 都要改，沒對上測試會提醒 |
+| 換一張作品圖 | 覆蓋 art/ 裡同名的 -1024 和 -2560 兩個檔，長寬比要和原圖相同 |
+| 畫框樣式 | data/scene.json 該作品的 frame，可用的樣式在 src/scene/works.js 的 FRAMES |
+| 介面顏色、版面 | styles/main.css |
+
+### 目前做不到的修改
+
+新增或移除作品、改變掛畫位置或尺寸，都需要重新計算展廳光影（light.webp 和 data/scene.json 是一起算出來的）。產生這兩個檔案的工具不在這個 repo 裡。只改 scene.json 的座標，畫會移動，但牆上的光和影子會留在原地。
 
 ## 檔案
 
-- index.html：頁面與程式
-- gallery.json：作品名稱、作者、年份、短評與掛畫位置，改文字就改這裡
+- index.html：頁面結構
+- styles/main.css：介面樣式
+- data/exhibition.json：展覽與作品的文字，works 的順序就是參觀順序
+- data/scene.json：烘焙產生的建築、掛畫位置與光影座標，欄位說明在 src/data.js 和 src/scene/charts.js
 - art/：作品圖，-1024 是遠看用，-2560 是湊近看用（較大的那份）
 - light.webp、floor.jpg：展廳光影與地板
 - vendor/：three.js 0.180.0（MIT 授權）
 
+程式在 src/，從 main.js 開始看：
+
+- main.js：載入資料、把各模組接起來、畫面更新
+- visitor.js：訪客的位置、走路、在畫前縮放
+- navigation.js：哪裡能站、怎麼繞路
+- framing.js：看一幅畫要站多遠
+- input.js：滑鼠、觸控、鍵盤
+- ui.js：說明牌、目錄、平面圖
+- tour.js、sound.js、pictures.js：自動導覽、腳步聲、作品圖的載入與釋放
+- scene/：展廳、燈具、畫框、地板與材質
+
 中文字型從 Google Fonts 載入，離線時改用系統字型。
+
+## 開發
+
+網站本身不需要安裝任何東西，以下工具只用來檢查。需要 Node.js 22 以上。
+
+    npm install
+    npm run check     # 格式、語法、模組引用、README 作品表、測試
+    npm run format    # 自動排版
+
+推上 GitHub 後會自動執行同一套檢查。
+
+更新 three.js：從 npm 套件 three 的 build/ 複製 three.module.min.js 和 three.core.min.js 到 vendor/，連同 LICENSE 一起更新，再把三間展廳走一遍確認畫面。
 
 ## 作品
 
+這張表由 `npm run readme` 產生，請不要手動修改。
+
+<!-- works:start -->
 | 編號 | 名稱 | 作者、年份 | 圖檔 |
 |---|---|---|---|
 | 1 | OLDMAN | Chiao，2016 | art/oldman-2560.jpg |
@@ -65,3 +107,4 @@
 | 34 | 長頸鹿 | Chiao，2018 | art/giraffe-2560.jpg |
 | 35 | 鼠鼠 | 喬，2017 | art/bear-2560.jpg |
 | 36 | 黑衣紳士 | Chiao，2014 | art/gent-2560.jpg |
+<!-- works:end -->

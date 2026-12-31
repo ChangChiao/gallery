@@ -1,0 +1,26 @@
+{
+  "name": "gallery",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "npx serve .",
+    "format": "prettier --write .",
+    "readme": "node scripts/readme-table.js",
+    "test": "node --test",
+    "check:format": "prettier --check .",
+    "check:lint": "eslint .",
+    "check:imports": "esbuild src/main.js --bundle --format=esm --alias:three=./vendor/three.module.min.js --log-level=warning --outfile=node_modules/.cache/bundle-check.js",
+    "check:readme": "node scripts/readme-table.js --check",
+    "check": "npm run check:format && npm run check:lint && npm run check:imports && npm run check:readme && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}

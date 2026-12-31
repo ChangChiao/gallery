@@ -1,0 +1,297 @@
+{
+  "title": "畫廊",
+  "tagline": "三間展廳，三十六件作品",
+  "summary": "素描、水墨與數位繪圖，2005 至 2018",
+  "rooms": ["第一展廳", "第二展廳", "第三展廳"],
+  "preload": ["oldman", "lose", "suit", "karst", "guanyu"],
+  "works": [
+    {
+      "id": "oldman",
+      "title": "OLDMAN",
+      "artist": "Chiao",
+      "year": "2016",
+      "medium": "鉛筆",
+      "note": "帽簷的陰影壓得很低，眼神反而更清楚。畫上題 2016.5.11。"
+    },
+    {
+      "id": "lose",
+      "title": "LOSE",
+      "artist": "Chiao",
+      "year": "2016",
+      "medium": "鉛筆",
+      "note": "臉是用一排排斜線堆出來的，退後兩步，五官才會浮現。"
+    },
+    {
+      "id": "elder",
+      "title": "並肩",
+      "artist": "",
+      "year": "",
+      "medium": "鉛筆",
+      "note": "老人看左，年輕人看右，兩張側臉疊在同一頁上。"
+    },
+    {
+      "id": "wolf",
+      "title": "WOLF",
+      "artist": "Chiao",
+      "year": "2016",
+      "medium": "鉛筆",
+      "note": "長矛的斜線和巨狼的身形，把畫面切成兩半。畫上題 2016.4.6。"
+    },
+    {
+      "id": "wenchang",
+      "title": "文昌君",
+      "artist": "喬",
+      "year": "2009",
+      "medium": "墨筆",
+      "note": "戴墨鏡的文昌君，扛著寫滿志願學校的大毛筆：「皆為我の囊中物」。畫上題 2009.3.28。"
+    },
+    {
+      "id": "man",
+      "title": "MAN",
+      "artist": "Chiao",
+      "year": "2016",
+      "medium": "鉛筆",
+      "note": "六張臉各占一格，右邊的人拿著杯子看向他們。畫上題 2016.4.7。"
+    },
+    {
+      "id": "doodle",
+      "title": "Doodle 排線",
+      "artist": "Chiao",
+      "year": "2016",
+      "medium": "鉛筆",
+      "note": "兩個戴著防毒面具、背著重裝備的人。畫上題 2016.3.9。"
+    },
+    {
+      "id": "seasons",
+      "title": "四季紙盒",
+      "artist": "",
+      "year": "",
+      "medium": "紙雕，照片",
+      "note": "春是花田和城堡，夏是海島和鯨魚，盒頂站著拿星星杖的女孩。"
+    },
+    {
+      "id": "profile",
+      "title": "側臉",
+      "artist": "",
+      "year": "",
+      "medium": "鉛筆",
+      "note": "衣服只有幾條線，重量都留給眉眼。"
+    },
+    {
+      "id": "archer",
+      "title": "獨眼弓手",
+      "artist": "",
+      "year": "",
+      "medium": "數位草稿",
+      "note": "弓和樹枝都伸出了灰底，畫面因此更大。"
+    },
+    {
+      "id": "suit",
+      "title": "練習頁",
+      "artist": "",
+      "year": "",
+      "medium": "墨筆、鉛筆",
+      "note": "下方的眼睛和半張臉，是同一頁上的練習。"
+    },
+    {
+      "id": "scholar",
+      "title": "松下",
+      "artist": "",
+      "year": "",
+      "medium": "水墨設色",
+      "note": "松針一筆一筆往外撇，樹下的人坐著看向畫外。"
+    },
+    {
+      "id": "karst",
+      "title": "雲山",
+      "artist": "",
+      "year": "",
+      "medium": "水墨設色",
+      "note": "山腳沒有畫出來，雲霧就從留白裡出現了。"
+    },
+    {
+      "id": "fireman",
+      "title": "火場",
+      "artist": "",
+      "year": "",
+      "medium": "數位繪圖",
+      "note": "手直接伸到你面前，火光都落在頭盔和反光條上。"
+    },
+    {
+      "id": "river",
+      "title": "江上漁舟",
+      "artist": "張喬婷",
+      "year": "2005",
+      "medium": "水墨",
+      "note": "遠山、近樹之間只有三條小船。題款「乙酉年春月」。"
+    },
+    {
+      "id": "gorge",
+      "title": "深山林木",
+      "artist": "",
+      "year": "",
+      "medium": "水墨",
+      "note": "近處的石頭墨色最重，山越遠越淡。"
+    },
+    {
+      "id": "coast",
+      "title": "海岸山岩風光",
+      "artist": "張喬婷",
+      "year": "2005",
+      "medium": "水墨設色",
+      "note": "岩壁占了右半邊，海上只有一個釣魚的人。題款「乙酉年新春」。"
+    },
+    {
+      "id": "autumn",
+      "title": "落葉行吟",
+      "artist": "張喬婷",
+      "year": "2005",
+      "medium": "水墨設色",
+      "note": "樹往右傾，人往左看。題款可見「十四年元旦」。"
+    },
+    {
+      "id": "forest",
+      "title": "林間招手",
+      "artist": "",
+      "year": "",
+      "medium": "數位繪圖",
+      "note": "先看見光，再看見光裡有個人在揮手。"
+    },
+    {
+      "id": "banana",
+      "title": "田邊芭蕉",
+      "artist": "",
+      "year": "",
+      "medium": "水彩",
+      "note": "全是綠色，所以田埂上那件紅衣服特別顯眼。"
+    },
+    {
+      "id": "eagles",
+      "title": "雙鷹",
+      "artist": "張喬婷",
+      "year": "",
+      "medium": "水墨",
+      "note": "一隻望遠，一隻低頭。右上角蓋著印章。"
+    },
+    {
+      "id": "comic",
+      "title": "自信心受創",
+      "artist": "",
+      "year": "2009",
+      "medium": "墨筆",
+      "note": "兩格漫畫：先被抓去拍照，再被大家笑。畫上題 2009.5.29。"
+    },
+    {
+      "id": "leopard",
+      "title": "豹",
+      "artist": "",
+      "year": "",
+      "medium": "原子筆",
+      "note": "畫在講義的空白處，背面的字還透得過來。"
+    },
+    {
+      "id": "alley",
+      "title": "WANTED：夜巷",
+      "artist": "",
+      "year": "",
+      "medium": "數位繪圖，印刷卡片",
+      "note": "路燈切出一塊斜斜的影子，跑過去的人剛好在交界上。"
+    },
+    {
+      "id": "tiger",
+      "title": "虎",
+      "artist": "Chiao",
+      "year": "2016",
+      "medium": "數位繪圖",
+      "note": "右邊整片留白，都是牠正在看的地方。畫上題 2016.5.19。"
+    },
+    {
+      "id": "wanted",
+      "title": "WANTED",
+      "artist": "",
+      "year": "",
+      "medium": "數位繪圖，印刷卡片",
+      "note": "最前面那把槍正對著你。下方寫著「People are devoured by their own desires」。"
+    },
+    {
+      "id": "pagoda",
+      "title": "塔與老街",
+      "artist": "",
+      "year": "2010",
+      "medium": "粉彩",
+      "note": "顏色一層疊一層，連路面都有藍有粉。木板上題 2010.12.31。"
+    },
+    {
+      "id": "hibari",
+      "title": "孤高のプライド 雲雀恭彌",
+      "artist": "野口",
+      "year": "2009",
+      "medium": "水彩色鉛筆",
+      "note": "畫筆還壓在紙上，黃色小鳥停在他肩後。畫上題 2009.8.7。"
+    },
+    {
+      "id": "guanyu",
+      "title": "關羽雲長",
+      "artist": "張喬婷",
+      "year": "2005",
+      "medium": "墨筆",
+      "note": "蜀國五虎將之一。掛在動線盡頭，從入口就看得見。畫上題 2005.6.24。"
+    },
+    {
+      "id": "pig",
+      "title": "小豬與彩色鉛筆",
+      "artist": "喬",
+      "year": "2009",
+      "medium": "色鉛筆",
+      "note": "彩虹色的鉛筆當成飛毯坐，歪著頭看你。畫上題 2009.8.28。"
+    },
+    {
+      "id": "cat",
+      "title": "花間貓武士",
+      "artist": "Joe",
+      "year": "",
+      "medium": "代針筆、麥克筆，畫布",
+      "note": "披甲的貓從牡丹後面探出來，畫筆還擱在旁邊。"
+    },
+    {
+      "id": "statue",
+      "title": "石像",
+      "artist": "",
+      "year": "",
+      "medium": "數位繪圖",
+      "note": "幾乎只用灰色，布的摺痕全靠明暗。"
+    },
+    {
+      "id": "sleuths",
+      "title": "十二名探",
+      "artist": "",
+      "year": "",
+      "medium": "鉛筆",
+      "note": "福爾摩斯、明智小五郎、白羅、羅蘋……每個人底下都寫了名字。"
+    },
+    {
+      "id": "giraffe",
+      "title": "長頸鹿",
+      "artist": "Chiao",
+      "year": "2018",
+      "medium": "麥克筆",
+      "note": "斑紋越往脖子下方越大。畫上題 2018.7。"
+    },
+    {
+      "id": "bear",
+      "title": "鼠鼠",
+      "artist": "喬",
+      "year": "2017",
+      "medium": "原子筆，便利貼",
+      "note": "畫在一張橘色便利貼上。題 2017.7.27。"
+    },
+    {
+      "id": "gent",
+      "title": "黑衣紳士",
+      "artist": "Chiao",
+      "year": "2014",
+      "medium": "數位繪圖",
+      "note": "光從左邊來，右半張臉藏在影子裡。畫上題 2014.7.30。"
+    }
+  ]
+}
