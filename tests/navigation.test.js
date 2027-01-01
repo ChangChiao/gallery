@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { mergeWorks } from '../src/data.js';
 import { fitDistance } from '../src/framing.js';
+import { HALL } from '../src/layout.js';
 import { createNavigation } from '../src/navigation.js';
 
 const read = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
@@ -28,7 +29,7 @@ test('walls, dividers and benches block, doorways do not', () => {
   assert.equal(nav.isFree(6, 0), true);
   assert.equal(nav.isFree(-14.25, 4), false);
   assert.equal(nav.isFree(-14.25, 0), true);
-  assert.equal(nav.isFree(-30.4, 0), false);
+  assert.equal(nav.isFree(HALL.west + 0.1, 0), false);
   for (const [x, z] of scene.benches) assert.equal(nav.isFree(x, z), false);
 });
 
