@@ -89,7 +89,7 @@
 <!-- works:start -->
 | 編號 | 名稱 | 作者、年份 | 圖檔 |
 |---|---|---|---|
-| 1 | 長頸恐龍 | — | art/sauropod-2560.jpg |
+| 1 | 長頸恐龍 | 約 2014 | art/sauropod-2560.jpg |
 | 2 | OLDMAN | Chiao，2016 | art/oldman-2560.jpg |
 | 3 | 短髮青年 | Chiao，2014 | art/youth-2560.jpg |
 | 4 | LOSE | Chiao，2016 | art/lose-2560.jpg |
@@ -98,38 +98,38 @@
 | 7 | 文昌君 | 喬，2009 | art/wenchang-2560.jpg |
 | 8 | MAN | Chiao，2016 | art/man-2560.jpg |
 | 9 | IRON MAN | Chiao，2013 | art/ironman-2560.jpg |
-| 10 | 獵食恐龍 | — | art/raptor-2560.jpg |
+| 10 | 獵食恐龍 | 約 2014 | art/raptor-2560.jpg |
 | 11 | Doodle 排線 | Chiao，2016 | art/doodle-2560.jpg |
-| 12 | 四季紙盒 | — | art/seasons-2560.jpg |
+| 12 | 四季紙盒 | 約 2009 | art/seasons-2560.jpg |
 | 13 | 側臉 | — | art/profile-2560.jpg |
 | 14 | 獨眼弓手 | — | art/archer-2560.jpg |
-| 15 | 練習頁 | — | art/suit-2560.jpg |
-| 16 | 水都 | — | art/venice-2560.jpg |
+| 15 | 練習頁 | 約 2014 | art/suit-2560.jpg |
+| 16 | 水都 | 約 2013 | art/venice-2560.jpg |
 | 17 | 松下 | — | art/scholar-2560.jpg |
-| 18 | 馬卡龍 | — | art/sweet-2560.jpg |
-| 19 | 燈籠巷 | — | art/lanterns-2560.jpg |
-| 20 | 雲山 | — | art/karst-2560.jpg |
+| 18 | 馬卡龍 | 約 2016 | art/sweet-2560.jpg |
+| 19 | 燈籠巷 | 約 2016 | art/lanterns-2560.jpg |
+| 20 | 雲山 | 2008 以前 | art/karst-2560.jpg |
 | 21 | 火場 | — | art/fireman-2560.jpg |
 | 22 | 江上漁舟 | 張喬婷，2005 | art/river-2560.jpg |
 | 23 | 雙燕 | 張喬婷，2004 | art/swallows-2560.jpg |
 | 24 | 深山林木 | — | art/gorge-2560.jpg |
 | 25 | 燈下悟空 | 2016 | art/wukong-2560.jpg |
-| 26 | 德川家康 | 張喬婷 | art/tokugawa-2560.jpg |
+| 26 | 德川家康 | 張喬婷，2008 以前 | art/tokugawa-2560.jpg |
 | 27 | 海岸山岩風光 | 張喬婷，2005 | art/coast-2560.jpg |
-| 28 | 郵差 | — | art/postman-2560.jpg |
-| 29 | 打烊後的咖啡館 | — | art/cafe-2560.jpg |
+| 28 | 郵差 | 約 2016 | art/postman-2560.jpg |
+| 29 | 打烊後的咖啡館 | 約 2015 | art/cafe-2560.jpg |
 | 30 | 落葉行吟 | 張喬婷，2005 | art/autumn-2560.jpg |
 | 31 | 林間招手 | — | art/forest-2560.jpg |
-| 32 | 田邊芭蕉 | — | art/banana-2560.jpg |
-| 33 | 看雲 | Chiao | art/clouds-2560.jpg |
+| 32 | 田邊芭蕉 | 2008 以前 | art/banana-2560.jpg |
+| 33 | 看雲 | Chiao，約 2013 | art/clouds-2560.jpg |
 | 34 | 雙鷹 | 張喬婷 | art/eagles-2560.jpg |
-| 35 | 山水圖 | 張喬婷 | art/shanshui-2560.jpg |
+| 35 | 山水圖 | 張喬婷，2008 以前 | art/shanshui-2560.jpg |
 | 36 | 自信心受創 | 2009 | art/comic-2560.jpg |
 | 37 | 豹 | — | art/leopard-2560.jpg |
 | 38 | WANTED：夜巷 | — | art/alley-2560.jpg |
 | 39 | 虎 | Chiao，2016 | art/tiger-2560.jpg |
 | 40 | WANTED | — | art/wanted-2560.jpg |
-| 41 | 龍 | — | art/dragon-2560.jpg |
+| 41 | 龍 | 約 2015 | art/dragon-2560.jpg |
 | 42 | 塔與老街 | 2010 | art/pagoda-2560.jpg |
 | 43 | 孤高のプライド 雲雀恭彌 | 野口，2009 | art/hibari-2560.jpg |
 | 44 | 關羽雲長 | 張喬婷，2005 | art/guanyu-2560.jpg |
@@ -147,39 +147,39 @@
 | 56 | NANA | 喬，2008 | art/nana-2560.jpg |
 | 57 | 彩虹主持人 | 喬，2008 | art/host-2560.jpg |
 | 58 | 草地上的朋友 | 喬，2008 | art/picnic-2560.jpg |
-| 59 | THE POLAR EXPRESS | 張喬婷 | art/polar-2560.jpg |
+| 59 | THE POLAR EXPRESS | 張喬婷，約 2010 | art/polar-2560.jpg |
 | 60 | うちはサスケ | CT，2012 | art/sasuke-2560.jpg |
 | 61 | MONKEY・D・LUFFY | CT，2012 | art/luffy-2560.jpg |
 | 62 | 火拳艾斯 | CT，2012 | art/ace-2560.jpg |
-| 63 | 抱胸的魯夫 | — | art/luffy-pencil-2560.jpg |
+| 63 | 抱胸的魯夫 | 2008 以前 | art/luffy-pencil-2560.jpg |
 | 64 | 持槍武將 | 喬，2006 | art/general-2560.jpg |
-| 65 | Just for you | — | art/just-for-you-2560.jpg |
-| 66 | 大喜之日 | — | art/groom-2560.jpg |
-| 67 | It's my show | — | art/my-show-2560.jpg |
-| 68 | Just Fighting!! | — | art/fighting-2560.jpg |
-| 69 | HELP!! | — | art/help-2560.jpg |
-| 70 | Dream | — | art/dream-head-2560.jpg |
-| 71 | 紅髮側臉 | — | art/redhead-2560.jpg |
-| 72 | 四季紙盒：秋與冬 | — | art/seasons-back-2560.jpg |
-| 73 | DREAM | — | art/dream-2560.jpg |
-| 74 | 躺著的貓 | Chiao | art/nap-2560.jpg |
+| 65 | Just for you | 約 2009 | art/just-for-you-2560.jpg |
+| 66 | 大喜之日 | 約 2010 | art/groom-2560.jpg |
+| 67 | It's my show | 約 2010 | art/my-show-2560.jpg |
+| 68 | Just Fighting!! | 約 2010 | art/fighting-2560.jpg |
+| 69 | HELP!! | 約 2010 | art/help-2560.jpg |
+| 70 | Dream | 約 2010 | art/dream-head-2560.jpg |
+| 71 | 紅髮側臉 | 約 2015 | art/redhead-2560.jpg |
+| 72 | 四季紙盒：秋與冬 | 約 2009 | art/seasons-back-2560.jpg |
+| 73 | DREAM | 約 2011 | art/dream-2560.jpg |
+| 74 | 躺著的貓 | Chiao，約 2014 | art/nap-2560.jpg |
 | 75 | 草地前的西裝 | Chiao，2014 | art/green-field-2560.jpg |
 | 76 | 鐵道 | Chiao，2014 | art/railway-2560.jpg |
 | 77 | 太空梭 | Chiao，2015 | art/shuttle-2560.jpg |
-| 78 | 關公像 | — | art/guandi-2560.jpg |
+| 78 | 關公像 | 約 2014 | art/guandi-2560.jpg |
 | 79 | 托拉法爾加・羅 | 喬，2015 | art/law-2560.jpg |
 | 80 | 攻堅 | Chiao，2015 | art/swat-2560.jpg |
 | 81 | 生日貓 | Chiao，2014 | art/birthday-cat-2560.jpg |
-| 82 | 父親節快樂 | — | art/father-2560.jpg |
+| 82 | 父親節快樂 | 約 2015 | art/father-2560.jpg |
 | 83 | 天祐高雄 | Chiao，2014 | art/kaohsiung-2560.jpg |
-| 84 | TAIPEI ZOO | — | art/zoo-2560.jpg |
-| 85 | 戰士與守衛 | 喬 | art/gladiator-2560.jpg |
-| 86 | 舉劍 | 喬 | art/sword-2560.jpg |
-| 87 | 火星 | — | art/embers-2560.jpg |
-| 88 | 機械側臉 | — | art/robot-2560.jpg |
-| 89 | 節目單 | — | art/program-2560.jpg |
-| 90 | 戴眼鏡的人 | Chiao | art/glasses-2560.jpg |
+| 84 | TAIPEI ZOO | 約 2014 | art/zoo-2560.jpg |
+| 85 | 戰士與守衛 | 喬，約 2015 | art/gladiator-2560.jpg |
+| 86 | 舉劍 | 喬，約 2015 | art/sword-2560.jpg |
+| 87 | 火星 | 約 2015 | art/embers-2560.jpg |
+| 88 | 機械側臉 | 約 2014 | art/robot-2560.jpg |
+| 89 | 節目單 | 約 2014 | art/program-2560.jpg |
+| 90 | 戴眼鏡的人 | Chiao，約 2013 | art/glasses-2560.jpg |
 | 91 | 領巾 | Chiao，2015 | art/scarf-2560.jpg |
 | 92 | 一口甜點 | Joe，2014 | art/dessert-2560.jpg |
-| 93 | 郵差：草稿 | — | art/postman-study-2560.jpg |
+| 93 | 郵差：草稿 | 約 2016 | art/postman-study-2560.jpg |
 <!-- works:end -->
