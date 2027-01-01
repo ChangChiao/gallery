@@ -37,7 +37,7 @@ async function start(renderer) {
   const { exhibition, scene: data, works } = await loadGallery();
   const anisotropy = Math.min(16, renderer.capabilities.getMaxAnisotropy());
   const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 60);
+  const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 90);
   camera.rotation.order = 'YXZ';
   const viewport = { w: 1, h: 1 };
 

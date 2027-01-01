@@ -13,7 +13,7 @@ const ICONS = {
 const SEAL = '#a8281c';
 const PAPER = '#fbfaf6';
 const INK = '#1c1b19';
-const ROOM_COLORS = ['#c9d1cc', '#efebe0', '#ddcfc2', '#cdd3da', '#dedbd0'];
+const ROOM_COLORS = ['#c9d1cc', '#efebe0', '#ddcfc2', '#cdd3da', '#dedbd0', '#dccfd0', '#e9e6dd'];
 const TIP_MS = 4500;
 
 /** @param onPick called with the index of a work chosen in the catalogue or on the plan */

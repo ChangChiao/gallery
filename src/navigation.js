@@ -50,7 +50,7 @@ export function createNavigation(benches) {
   }
 
   function isLineFree(a, b) {
-    const steps = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.08);
+    const steps = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.01);
     for (let i = 0; i <= steps; i++) {
       const t = steps ? i / steps : 0;
       if (!isFree(lerp(a[0], b[0], t), lerp(a[1], b[1], t))) return false;
