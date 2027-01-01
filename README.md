@@ -110,20 +110,20 @@
 | 19 | 燈籠巷 | 約 2016 | art/lanterns-2560.jpg |
 | 20 | 雲山 | 2008 以前 | art/karst-2560.jpg |
 | 21 | 火場 | — | art/fireman-2560.jpg |
-| 22 | 江上漁舟 | 張喬婷，2005 | art/river-2560.jpg |
-| 23 | 雙燕 | 張喬婷，2004 | art/swallows-2560.jpg |
+| 22 | 江上漁舟 | 2005 | art/river-2560.jpg |
+| 23 | 雙燕 | 2004 | art/swallows-2560.jpg |
 | 24 | 深山林木 | — | art/gorge-2560.jpg |
 | 25 | 燈下悟空 | 2016 | art/wukong-2560.jpg |
-| 26 | 德川家康 | 張喬婷，2008 以前 | art/tokugawa-2560.jpg |
-| 27 | 海岸山岩風光 | 張喬婷，2005 | art/coast-2560.jpg |
+| 26 | 德川家康 | 2008 以前 | art/tokugawa-2560.jpg |
+| 27 | 海岸山岩風光 | 2005 | art/coast-2560.jpg |
 | 28 | 郵差 | 約 2016 | art/postman-2560.jpg |
 | 29 | 打烊後的咖啡館 | 約 2015 | art/cafe-2560.jpg |
-| 30 | 落葉行吟 | 張喬婷，2005 | art/autumn-2560.jpg |
+| 30 | 落葉行吟 | 2005 | art/autumn-2560.jpg |
 | 31 | 林間招手 | — | art/forest-2560.jpg |
 | 32 | 田邊芭蕉 | 2008 以前 | art/banana-2560.jpg |
 | 33 | 看雲 | Chiao，約 2013 | art/clouds-2560.jpg |
-| 34 | 雙鷹 | 張喬婷 | art/eagles-2560.jpg |
-| 35 | 山水圖 | 張喬婷，2008 以前 | art/shanshui-2560.jpg |
+| 34 | 雙鷹 | — | art/eagles-2560.jpg |
+| 35 | 山水圖 | 2008 以前 | art/shanshui-2560.jpg |
 | 36 | 自信心受創 | 2009 | art/comic-2560.jpg |
 | 37 | 豹 | — | art/leopard-2560.jpg |
 | 38 | WANTED：夜巷 | — | art/alley-2560.jpg |
@@ -132,7 +132,7 @@
 | 41 | 龍 | 約 2015 | art/dragon-2560.jpg |
 | 42 | 塔與老街 | 2010 | art/pagoda-2560.jpg |
 | 43 | 孤高のプライド 雲雀恭彌 | 野口，2009 | art/hibari-2560.jpg |
-| 44 | 關羽雲長 | 張喬婷，2005 | art/guanyu-2560.jpg |
+| 44 | 關羽雲長 | 2005 | art/guanyu-2560.jpg |
 | 45 | 小豬與彩色鉛筆 | 喬，2009 | art/pig-2560.jpg |
 | 46 | 花間貓武士 | Joe | art/cat-2560.jpg |
 | 47 | Nick | 2016 | art/nick-2560.jpg |
@@ -147,7 +147,7 @@
 | 56 | NANA | 喬，2008 | art/nana-2560.jpg |
 | 57 | 彩虹主持人 | 喬，2008 | art/host-2560.jpg |
 | 58 | 草地上的朋友 | 喬，2008 | art/picnic-2560.jpg |
-| 59 | THE POLAR EXPRESS | 張喬婷，約 2010 | art/polar-2560.jpg |
+| 59 | THE POLAR EXPRESS | 約 2010 | art/polar-2560.jpg |
 | 60 | うちはサスケ | CT，2012 | art/sasuke-2560.jpg |
 | 61 | MONKEY・D・LUFFY | CT，2012 | art/luffy-2560.jpg |
 | 62 | 火拳艾斯 | CT，2012 | art/ace-2560.jpg |
