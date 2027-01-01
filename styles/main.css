@@ -228,8 +228,11 @@ svg.i {
   place-items: center;
   margin-right: -10px;
 }
+#plan-scroll {
+  overflow-x: auto;
+}
 #plan {
-  width: 100%;
+  width: 614px;
   height: auto;
   display: block;
   margin-bottom: 8px;

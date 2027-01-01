@@ -111,7 +111,7 @@ function buildTitle({ title, tagline, summary }, charts, { litMap }, drawn, add)
 
 /** Closed entrance door behind the visitor, with an exit sign above it. */
 function buildEntrance(charts, { litMap, shader }, drawn, add) {
-  const wall = charts.wallAt(0, 1, -HALL.halfLength);
+  const wall = charts.wallAt(0, 1, HALL.west);
   const door = drawn(920, 1160, (ctx, w, h) => {
     ctx.fillStyle = '#6f5a42';
     ctx.fillRect(0, 0, w, h);

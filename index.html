@@ -5,7 +5,7 @@
     <title>畫廊</title>
     <meta
       name="claude:search"
-      content="可以走動的立體畫廊，像虛擬美術館。三間相連的展廳掛著三十六幅手繪作品，訪客用滑鼠、鍵盤或手指在木地板上走動，走到畫前閱讀說明牌，湊近看筆觸，也能從目錄與平面圖選畫或開啟自動導覽。畫面有天窗光、投射燈與地板倒影。Virtual 3D art gallery, museum walkthrough, exhibition viewer."
+      content="可以走動的立體畫廊，像虛擬美術館。五間相連的展廳掛著九十三幅手繪作品，訪客用滑鼠、鍵盤或手指在木地板上走動，走到畫前閱讀說明牌，湊近看筆觸，也能從目錄與平面圖選畫或開啟自動導覽。畫面有天窗光、投射燈與地板倒影。Virtual 3D art gallery, museum walkthrough, exhibition viewer."
     />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,7 +29,7 @@
 
     <section id="intro" class="card">
       <h1>畫廊</h1>
-      <p>三間展廳，三十六件作品。慢慢走，靠近看。</p>
+      <p>五間展廳，九十三件作品。慢慢走，靠近看。</p>
       <button id="enter" disabled>載入中</button>
       <ul>
         <li>點地板走過去，點畫作走到畫前</li>
@@ -81,7 +81,9 @@
           <svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg>
         </button>
       </header>
-      <svg id="plan" viewBox="-14.6 -7.6 29.2 15.2" role="img" aria-label="展廳平面圖"></svg>
+      <div id="plan-scroll">
+        <svg id="plan" viewBox="-31.1 -7.6 45.7 15.2" role="img" aria-label="展廳平面圖"></svg>
+      </div>
       <div id="rows"></div>
     </aside>
     <div id="tip" class="card" role="status" style="opacity: 0"></div>

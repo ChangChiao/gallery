@@ -4,11 +4,12 @@
 // spotlights follow the usual formula closely: intensity * cos(angle to the wall) / distance², with
 // a soft cone edge. The numbers in LAMPS were fitted to it (about 0.015 RMS of 0..1.6). They hold
 // for direct light only; the little extra light bouncing around the room is left out.
+// The rooms added later (charts with "added") are not in the base; ambientLight fills them in.
 //
 // Every run starts from the base again, so nothing degrades over time.
 import { readFile } from 'node:fs/promises';
 import sharp from 'sharp';
-import { DIVIDER, HALL } from '../../src/layout.js';
+import { HALL, ROOMS } from '../../src/layout.js';
 import { pathOf } from './project.js';
 
 const LAMPS = {
@@ -40,11 +41,36 @@ export function lampLight(lamp, room, pair, point, ax, s) {
   return color.map((c) => c * strength);
 }
 
-const ROOM_X = [
-  [-HALL.halfLength, -DIVIDER.outer],
-  [-DIVIDER.inner, DIVIDER.inner],
-  [DIVIDER.outer, HALL.halfLength],
-];
+const STRIP_LIGHT = [0.4, 0.37, 0.31]; // per metre of ceiling strip
+const BOUNCE = [0.1, 0.085, 0.06]; // light reflected around the room
+const CEILING = 4.2;
+
+/**
+ * Light without spotlights in the later rooms, which the original bake does not cover. The numbers
+ * were chosen to match the first room in light-base.webp.
+ */
+export function ambientLight(strips, [x, y, z], ax, s) {
+  const room = ROOMS.find(([from, to]) => x >= from - 0.01 && x <= to + 0.01);
+  let direct = 0;
+  for (const [x0, x1, z0, z1] of strips) {
+    const stripX = (x0 + x1) / 2;
+    if (!room || stripX < room[0] || stripX > room[1]) continue;
+    const step = (z1 - z0) / 14;
+    for (let i = 0; i < 14; i++) {
+      const ray = [stripX - x, CEILING - y, z0 + (i + 0.5) * step - z];
+      const facing = ray[ax] * s;
+      if (facing > 0) direct += (step * facing * ray[1]) / Math.hypot(...ray) ** 4;
+    }
+  }
+  // corners and edges receive less of the reflected light
+  const walls = room ? [x - room[0], room[1] - x] : [];
+  const edges = [walls, [y, CEILING - y], [z + HALL.halfDepth, HALL.halfDepth - z]];
+  const open = edges
+    .filter((_, axis) => axis !== ax)
+    .flat()
+    .reduce((share, distance) => share * (1 - 0.35 * Math.exp(-Math.max(0, distance) / 0.5)), 1);
+  return BOUNCE.map((value, k) => value * open + STRIP_LIGHT[k] * direct);
+}
 
 function toWorld(chart, u, v) {
   if (chart.ax === 0) return [chart.p, v, u];
@@ -95,7 +121,6 @@ export async function bakeLight(scene) {
   const base = await readFile(pathOf('data/light-base.webp'));
   const added = scene.works.filter((w) => w.added);
   const charts = allocateCanvases(scene, added);
-  if (!added.length) return { light: base, charts };
 
   const { data, info } = await sharp(base)
     .removeAlpha()
@@ -115,7 +140,7 @@ export async function bakeLight(scene) {
   const lightAt = (point, { ax, s }) => {
     const sum = [0, 0, 0];
     for (const { lamp, room, pair } of lamps) {
-      const [from, to] = ROOM_X[room];
+      const [from, to] = ROOMS[room];
       if (point[0] < from - 0.01 || point[0] > to + 0.01) continue;
       lampLight(lamp, room, pair, point, ax, s)?.forEach((value, k) => (sum[k] += value));
     }
@@ -131,6 +156,13 @@ export async function bakeLight(scene) {
       }
     }
   };
+
+  for (const chart of charts.filter((c) => c.added)) {
+    eachTexel(chart, (x, y, u, v) =>
+      write(x, y, ambientLight(scene.strips, toWorld(chart, u, v), chart.ax, chart.s)),
+    );
+    padEdges(chart, data, offset);
+  }
 
   // pictures first: they take the untouched wall light behind them plus their own lamps
   for (const work of added) {

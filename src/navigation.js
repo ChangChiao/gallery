@@ -1,13 +1,13 @@
 // Where a visitor may stand, and how to walk from one point to another.
-import { DIVIDER, HALL } from './layout.js';
+import { DIVIDERS, DOOR_HALF, HALL } from './layout.js';
 import { lerp } from './math.js';
 
 const BODY = 0.38; // clearance to walls
 const BENCH_CLEARANCE = 0.3;
 const CELL = 0.25; // path-finding grid
-const COLS = (2 * HALL.halfLength) / CELL + 1;
+const COLS = (HALL.east - HALL.west) / CELL + 1;
 const ROWS = (2 * HALL.halfDepth) / CELL + 1;
-const cellX = (col) => -HALL.halfLength + col * CELL;
+const cellX = (col) => HALL.west + col * CELL;
 const cellZ = (row) => -HALL.halfDepth + row * CELL;
 const colOf = (cell) => cell % COLS;
 const rowOf = (cell) => Math.floor(cell / COLS);
@@ -15,11 +15,11 @@ const rowOf = (cell) => Math.floor(cell / COLS);
 /** @param benches list of [x, z, sizeX, sizeZ] */
 export function createNavigation(benches) {
   function isFree(x, z) {
-    const ax = Math.abs(x);
     const az = Math.abs(z);
-    if (!(ax < HALL.halfLength - BODY && az < HALL.halfDepth - BODY)) return false;
-    const inDivider = ax > DIVIDER.inner - BODY && ax < DIVIDER.outer + BODY;
-    if (inDivider && az > DIVIDER.doorHalf - BODY) return false;
+    const inHall = x > HALL.west + BODY && x < HALL.east - BODY && az < HALL.halfDepth - BODY;
+    if (!inHall) return false;
+    const inDivider = DIVIDERS.some(([from, to]) => x > from - BODY && x < to + BODY);
+    if (inDivider && az > DOOR_HALF - BODY) return false;
     return !benches.some(
       ([bx, bz, sx, sz]) =>
         Math.abs(x - bx) < sx / 2 + BENCH_CLEARANCE && Math.abs(z - bz) < sz / 2 + BENCH_CLEARANCE,
@@ -59,7 +59,7 @@ export function createNavigation(benches) {
   }
 
   function closestCell([x, z]) {
-    const col = Math.round((x + HALL.halfLength) / CELL);
+    const col = Math.round((x - HALL.west) / CELL);
     const row = Math.round((z + HALL.halfDepth) / CELL);
     let best = -1;
     let bestDistance = Infinity;

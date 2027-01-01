@@ -1,6 +1,6 @@
 // Everything on top of the 3D view. Knows the DOM, not the scene.
 import { byline } from './data.js';
-import { DIVIDER, HALL } from './layout.js';
+import { DIVIDERS, DOOR_HALF, HALL, ROOMS } from './layout.js';
 
 export const $ = (id) => document.getElementById(id);
 
@@ -13,7 +13,7 @@ const ICONS = {
 const SEAL = '#a8281c';
 const PAPER = '#fbfaf6';
 const INK = '#1c1b19';
-const ROOM_COLORS = ['#c9d1cc', '#efebe0', '#ddcfc2'];
+const ROOM_COLORS = ['#c9d1cc', '#efebe0', '#ddcfc2', '#cdd3da', '#dedbd0'];
 const TIP_MS = 4500;
 
 /** @param onPick called with the index of a work chosen in the catalogue or on the plan */
@@ -59,6 +59,7 @@ export function createUi({ exhibition, works, benches, onPick }) {
       thumbnails[index].src = url;
     },
     updatePlan: plan.update,
+    centrePlan: plan.centre,
     get drawerOpen() {
       return !$('drawer').hidden;
     },
@@ -133,25 +134,24 @@ function buildPlan(works, benches, onPick) {
     parent.append(element);
     return element;
   };
-  const { halfLength: L, halfDepth: D } = HALL;
-  const { inner, outer, doorHalf } = DIVIDER;
-  const wall = (inner + outer) / 2;
+  const { west, east, halfDepth: D } = HALL;
+  const walls = DIVIDERS.map(([from, to]) => (from + to) / 2);
 
-  [
-    [-L, L - outer],
-    [-inner, 2 * inner],
-    [outer, L - outer],
-  ].forEach(([x, width], i) =>
-    draw('rect', { x, y: -D, width, height: 2 * D, fill: ROOM_COLORS[i] }),
+  ROOMS.forEach(([x, end], i) =>
+    draw('rect', { x, y: -D, width: end - x, height: 2 * D, fill: ROOM_COLORS[i] }),
   );
-  for (const x of [-wall, wall]) {
-    draw('rect', { x: x - 0.3, y: -doorHalf, width: 0.6, height: 2 * doorHalf, fill: '#e6e1d5' });
+  for (const x of walls) {
+    draw('rect', {
+      x: x - 0.3,
+      y: -DOOR_HALF,
+      width: 0.6,
+      height: 2 * DOOR_HALF,
+      fill: '#e6e1d5',
+    });
   }
-  const dividers = [-wall, wall]
-    .map((x) => `M${x} ${-D}V${-doorHalf}M${x} ${doorHalf}V${D}`)
-    .join('');
+  const dividers = walls.map((x) => `M${x} ${-D}V${-DOOR_HALF}M${x} ${DOOR_HALF}V${D}`).join('');
   draw('path', {
-    d: `M${-L} -1.15V${-D}H${L}V${D}H${-L}V1.15${dividers}`,
+    d: `M${west} -1.15V${-D}H${east}V${D}H${west}V1.15${dividers}`,
     fill: 'none',
     stroke: INK,
     'stroke-width': 0.32,
@@ -181,6 +181,8 @@ function buildPlan(works, benches, onPick) {
   const you = draw('path', { d: 'M0 -.75L.5 .5L0 .22L-.5 .5Z', fill: SEAL });
 
   return {
+    /** Scrolls the plan, which is wider than the drawer, to the visitor. */
+    centre: () => you.scrollIntoView({ block: 'nearest', inline: 'center' }),
     update(me, current) {
       const degrees = ((me.yaw * 180) / Math.PI).toFixed(0);
       you.setAttribute(

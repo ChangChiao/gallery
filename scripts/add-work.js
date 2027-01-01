@@ -3,8 +3,17 @@ import { rm } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import sharp from 'sharp';
 import { FRAMES } from '../src/frames.js';
+import { ROOMS } from '../src/layout.js';
 import { bakeLight } from './lib/light.js';
-import { pathOf, readProject, run, updateCount, UserError, writeProject } from './lib/project.js';
+import {
+  chineseNumber,
+  pathOf,
+  readProject,
+  run,
+  updateCount,
+  UserError,
+  writeProject,
+} from './lib/project.js';
 import { CENTRE_HEIGHT, freeSpaces, lampsFor, positionIn, tourIndex } from './lib/walls.js';
 
 const HELP = `新增畫作：
@@ -20,8 +29,8 @@ const HELP = `新增畫作：
   --artist   作者
   --year     年份
   --note     短評
-  --size     畫作長邊，單位公尺（預設：第一、三展廳 0.8，第二展廳 1.4）
-  --room     展廳 1、2、3（預設：自動挑空位最寬的）
+  --size     畫作長邊，單位公尺（預設：第二展廳 1.4，其他展廳 0.8）
+  --room     展廳 1 到 ${ROOMS.length}（預設：自動挑空位最寬的）
   --frame    畫框 ${Object.keys(FRAMES).join('、')}（預設 oak）
   --mat      畫與框之間的白邊寬度，單位公尺（預設 0.05，不要白邊填 0）
   --dry-run  只顯示會掛在哪裡，不寫入檔案
@@ -34,7 +43,7 @@ const FRAME_WIDTH = { gold: 0.075, white: 0.09, walnut: 0.05, oak: 0.035, black:
 const SIDES = { 0: { 1: '西', '-1': '東' }, 2: { 1: '北', '-1': '南' } };
 
 const round = (metres) => Number(metres.toFixed(4));
-const wallName = ({ room, ax, s }) => `第${'一二三'[room]}展廳${SIDES[ax][s]}牆`;
+const wallName = ({ room, ax, s }) => `第${chineseNumber(room + 1)}展廳${SIDES[ax][s]}牆`;
 
 function readOptions() {
   try {
@@ -87,7 +96,7 @@ function choosePlace(scene, photo, values) {
     throw new UserError(`沒有 ${frame} 這種畫框，可用：${Object.keys(FRAMES).join('、')}`);
   }
   const mat = numberIn(values.mat ?? 0.05, 'mat', 0, 0.3);
-  const wanted = values.room && numberIn(values.room, 'room', 1, 3) - 1;
+  const wanted = values.room && numberIn(values.room, 'room', 1, ROOMS.length) - 1;
   const size = values.size && numberIn(values.size, 'size', 0.2, 2);
   const options = freeSpaces(scene)
     .filter((space) => wanted === undefined || space.room === wanted)

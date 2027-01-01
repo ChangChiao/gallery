@@ -3,6 +3,7 @@
 //   u0 u1 v0 v1  extent in world coordinates along its two other axes
 //   uv           [x, y, width, height] in the light map, in texels
 //   hole         doorway as [u0, u1, v0, v1], or null
+//   added        part of the later rooms, lit by scripts/lib/light.js instead of the original bake
 import * as THREE from 'three';
 
 const close = (a, b) => Math.abs(a - b) < 0.01;
@@ -79,7 +80,7 @@ export function createCharts({ charts, atlas }) {
     lightUv,
     quads,
     pieces,
-    floor: charts.find((c) => c.mat === 'floor'),
+    floors: charts.filter((c) => c.mat === 'floor'),
     canvasOf: (work) => charts.find((c) => c.mat === 'canvas' && c.work === work.id),
     wallAt: (ax, s, p) =>
       charts.find((c) => c.mat === 'wall' && c.ax === ax && c.s === s && close(c.p, p)),
