@@ -1,5 +1,5 @@
 // Finds free wall space and works out where a new work and its lamps go.
-import { DIVIDER, HALL } from '../../src/layout.js';
+import { HALL, ROOMS } from '../../src/layout.js';
 
 export const CENTRE_HEIGHT = 1.55;
 const CORNER = 0.45; // clearance to the corners of the room
@@ -8,15 +8,15 @@ const TALL_ROOM = 1;
 
 /** Things on the walls that are neither works nor doorways, see src/scene/rooms.js. */
 const FIXTURES = [
-  { ax: 0, s: 1, p: -HALL.halfLength, from: -1.15, to: 1.15 }, // entrance door
-  { ax: 0, s: -1, p: -DIVIDER.outer, from: -5.9, to: -2.3 }, // exhibition title
+  { ax: 0, s: 1, p: HALL.west, from: -1.15, to: 1.15 }, // entrance door
+  { ax: 0, s: -1, p: ROOMS[0][1], from: -5.9, to: -2.3 }, // exhibition title
 ];
 
 const sameWall = (a, b) => a.ax === b.ax && a.s === b.s && Math.abs(a.p - b.p) < 0.01;
 
 export function roomOf(chart) {
   const x = chart.ax === 0 ? chart.p + chart.s * 0.1 : (chart.u0 + chart.u1) / 2;
-  return x < -DIVIDER.inner ? 0 : x < DIVIDER.inner ? 1 : 2;
+  return ROOMS.findIndex(([from, to]) => x > from && x < to);
 }
 
 /** Stretch of wall a work needs, including the label on its right-hand side. */

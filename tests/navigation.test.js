@@ -26,6 +26,9 @@ test('walls, dividers and benches block, doorways do not', () => {
   assert.equal(nav.isFree(13.9, 0), false);
   assert.equal(nav.isFree(6, 4), false);
   assert.equal(nav.isFree(6, 0), true);
+  assert.equal(nav.isFree(-14.25, 4), false);
+  assert.equal(nav.isFree(-14.25, 0), true);
+  assert.equal(nav.isFree(-30.4, 0), false);
   for (const [x, z] of scene.benches) assert.equal(nav.isFree(x, z), false);
 });
 

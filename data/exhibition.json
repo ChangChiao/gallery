@@ -1,10 +1,18 @@
 {
   "title": "畫廊",
-  "tagline": "三間展廳，三十六件作品",
-  "summary": "素描、水墨與數位繪圖，2005 至 2018",
-  "rooms": ["第一展廳", "第二展廳", "第三展廳"],
+  "tagline": "五間展廳，九十三件作品",
+  "summary": "素描、水墨與數位繪圖，2004 至 2018",
+  "rooms": ["第一展廳", "第二展廳", "第三展廳", "第四展廳", "第五展廳"],
   "preload": ["oldman", "lose", "suit", "karst", "guanyu"],
   "works": [
+    {
+      "id": "sauropod",
+      "title": "長頸恐龍",
+      "artist": "",
+      "year": "約 2014",
+      "medium": "鉛筆",
+      "note": "脖子幾乎橫過整張紙，背景的樹只留輕輕幾筆。"
+    },
     {
       "id": "oldman",
       "title": "OLDMAN",
@@ -12,6 +20,14 @@
       "year": "2016",
       "medium": "鉛筆",
       "note": "帽簷的陰影壓得很低，眼神反而更清楚。畫上題 2016.5.11。"
+    },
+    {
+      "id": "youth",
+      "title": "短髮青年",
+      "artist": "Chiao",
+      "year": "2014",
+      "medium": "鉛筆",
+      "note": "頭髮一根一根往上刺，臉上的線卻幾乎看不見。畫上題 2014.8.6。"
     },
     {
       "id": "lose",
@@ -54,6 +70,22 @@
       "note": "六張臉各占一格，右邊的人拿著杯子看向他們。畫上題 2016.4.7。"
     },
     {
+      "id": "ironman",
+      "title": "IRON MAN",
+      "artist": "Chiao",
+      "year": "2013",
+      "medium": "鉛筆",
+      "note": "上面是人，下面是盔甲，掌心的光把畫面切成兩半。"
+    },
+    {
+      "id": "raptor",
+      "title": "獵食恐龍",
+      "artist": "",
+      "year": "約 2014",
+      "medium": "鉛筆",
+      "note": "牙齒和爪子畫得最重，遠處的長頸龍淡得像霧。"
+    },
+    {
       "id": "doodle",
       "title": "Doodle 排線",
       "artist": "Chiao",
@@ -65,7 +97,7 @@
       "id": "seasons",
       "title": "四季紙盒",
       "artist": "",
-      "year": "",
+      "year": "約 2009",
       "medium": "紙雕，照片",
       "note": "春是花田和城堡，夏是海島和鯨魚，盒頂站著拿星星杖的女孩。"
     },
@@ -89,9 +121,17 @@
       "id": "suit",
       "title": "練習頁",
       "artist": "",
-      "year": "",
+      "year": "約 2014",
       "medium": "墨筆、鉛筆",
       "note": "下方的眼睛和半張臉，是同一頁上的練習。"
+    },
+    {
+      "id": "venice",
+      "title": "水都",
+      "artist": "",
+      "year": "約 2013",
+      "medium": "油性粉彩",
+      "note": "紅屋頂、紅橋、紅遮陽棚，一路把眼睛帶到小船上。"
     },
     {
       "id": "scholar",
@@ -102,10 +142,26 @@
       "note": "松針一筆一筆往外撇，樹下的人坐著看向畫外。"
     },
     {
+      "id": "sweet",
+      "title": "馬卡龍",
+      "artist": "",
+      "year": "約 2016",
+      "medium": "數位繪圖",
+      "note": "馬卡龍從禮盒裡飛出來，離你最近的幾顆都糊掉了。"
+    },
+    {
+      "id": "lanterns",
+      "title": "燈籠巷",
+      "artist": "",
+      "year": "約 2016",
+      "medium": "數位繪圖",
+      "note": "近看只有色塊，退後幾步，巷子和燈籠才出現。"
+    },
+    {
       "id": "karst",
       "title": "雲山",
       "artist": "",
-      "year": "",
+      "year": "2008 以前",
       "medium": "水墨設色",
       "note": "山腳沒有畫出來，雲霧就從留白裡出現了。"
     },
@@ -126,6 +182,14 @@
       "note": "遠山、近樹之間只有三條小船。題款「乙酉年春月」。"
     },
     {
+      "id": "swallows",
+      "title": "雙燕",
+      "artist": "張喬婷",
+      "year": "2004",
+      "medium": "水墨設色",
+      "note": "一隻俯衝，一隻回頭，柳條把牠們連在一起。題款「九十三年十月」。"
+    },
+    {
       "id": "gorge",
       "title": "深山林木",
       "artist": "",
@@ -134,12 +198,44 @@
       "note": "近處的石頭墨色最重，山越遠越淡。"
     },
     {
+      "id": "wukong",
+      "title": "燈下悟空",
+      "artist": "",
+      "year": "2016",
+      "medium": "數位繪圖",
+      "note": "悟空蹲在屋脊上，滿天宮燈照亮他的半邊臉。"
+    },
+    {
+      "id": "tokugawa",
+      "title": "德川家康",
+      "artist": "張喬婷",
+      "year": "2008 以前",
+      "medium": "墨筆",
+      "note": "長槍斜斜穿過畫面，馬蹄沒有畫完，像正要衝出紙外。"
+    },
+    {
       "id": "coast",
       "title": "海岸山岩風光",
       "artist": "張喬婷",
       "year": "2005",
       "medium": "水墨設色",
       "note": "岩壁占了右半邊，海上只有一個釣魚的人。題款「乙酉年新春」。"
+    },
+    {
+      "id": "postman",
+      "title": "郵差",
+      "artist": "",
+      "year": "約 2016",
+      "medium": "數位繪圖",
+      "note": "一手抱包裹，另一手停著白鴿，後面的郵筒是唯一的紅。"
+    },
+    {
+      "id": "cafe",
+      "title": "打烊後的咖啡館",
+      "artist": "",
+      "year": "約 2015",
+      "medium": "數位繪圖",
+      "note": "燈泡只夠照亮吧台，最亮的反而是桌邊那塊招牌。"
     },
     {
       "id": "autumn",
@@ -161,9 +257,17 @@
       "id": "banana",
       "title": "田邊芭蕉",
       "artist": "",
-      "year": "",
+      "year": "2008 以前",
       "medium": "水彩",
       "note": "全是綠色，所以田埂上那件紅衣服特別顯眼。"
+    },
+    {
+      "id": "clouds",
+      "title": "看雲",
+      "artist": "Chiao",
+      "year": "約 2013",
+      "medium": "油性粉彩",
+      "note": "天空占了一大半，那個人只有一點點高。兩支粉彩筆還擱在雲上。"
     },
     {
       "id": "eagles",
@@ -172,6 +276,14 @@
       "year": "",
       "medium": "水墨",
       "note": "一隻望遠，一隻低頭。右上角蓋著印章。"
+    },
+    {
+      "id": "shanshui",
+      "title": "山水圖",
+      "artist": "張喬婷",
+      "year": "2008 以前",
+      "medium": "水墨",
+      "note": "山是一圈圈疊上去的，松針則一根根往外撇。左下蓋著印章。"
     },
     {
       "id": "comic",
@@ -214,6 +326,14 @@
       "note": "最前面那把槍正對著你。下方寫著「People are devoured by their own desires」。"
     },
     {
+      "id": "dragon",
+      "title": "龍",
+      "artist": "",
+      "year": "約 2015",
+      "medium": "數位繪圖",
+      "note": "鱗片一片片描過，旁邊的「龍」字只用了幾筆。"
+    },
+    {
       "id": "pagoda",
       "title": "塔與老街",
       "artist": "",
@@ -254,6 +374,14 @@
       "note": "披甲的貓從牡丹後面探出來，畫筆還擱在旁邊。"
     },
     {
+      "id": "nick",
+      "title": "Nick",
+      "artist": "",
+      "year": "2016",
+      "medium": "數位繪圖",
+      "note": "眼皮垂一半，嘴角抬一半。畫上題 2016.6.7。"
+    },
+    {
       "id": "statue",
       "title": "石像",
       "artist": "",
@@ -292,6 +420,334 @@
       "year": "2014",
       "medium": "數位繪圖",
       "note": "光從左邊來，右半張臉藏在影子裡。畫上題 2014.7.30。"
+    },
+    {
+      "id": "maple-thief",
+      "title": "楓之谷 雙刀",
+      "artist": "喬",
+      "year": "2007",
+      "medium": "麥克筆",
+      "note": "右邊還留著另一個人的鉛筆稿。畫上題 2007.2.4。"
+    },
+    {
+      "id": "mage",
+      "title": "舉手指的法師",
+      "artist": "喬",
+      "year": "2008",
+      "medium": "麥克筆",
+      "note": "法杖上的綠球也有表情，和主人一樣吵。畫上題 2008.6.14。"
+    },
+    {
+      "id": "ryoma",
+      "title": "RYOMA ECHIZEN",
+      "artist": "喬",
+      "year": "2008",
+      "medium": "麥克筆",
+      "note": "球拍橫在胸前，背後的藍色是一筆筆刷出來的。畫上題 2008.6.15。"
+    },
+    {
+      "id": "nana",
+      "title": "NANA",
+      "artist": "喬",
+      "year": "2008",
+      "medium": "麥克筆",
+      "note": "眨著一隻眼，T 恤上寫著 Black Stones。"
+    },
+    {
+      "id": "host",
+      "title": "彩虹主持人",
+      "artist": "喬",
+      "year": "2008",
+      "medium": "麥克筆",
+      "note": "整道彩虹都從他背後往外放射。畫上題 2008.6.15。"
+    },
+    {
+      "id": "picnic",
+      "title": "草地上的朋友",
+      "artist": "喬",
+      "year": "2008",
+      "medium": "麥克筆",
+      "note": "四個朋友圍著一籃花，右下角還多掉了一朵。畫上題 2008.6.14。"
+    },
+    {
+      "id": "polar",
+      "title": "THE POLAR EXPRESS",
+      "artist": "張喬婷",
+      "year": "約 2010",
+      "medium": "色鉛筆",
+      "note": "火車正對著你開來，聖誕樹剛好立在車頭上。"
+    },
+    {
+      "id": "sasuke",
+      "title": "うちはサスケ",
+      "artist": "CT",
+      "year": "2012",
+      "medium": "藍色筆",
+      "note": "整件衣服都用同一支藍筆排出來。畫上題 2012.12.8。"
+    },
+    {
+      "id": "luffy",
+      "title": "MONKEY・D・LUFFY",
+      "artist": "CT",
+      "year": "2012",
+      "medium": "藍色筆",
+      "note": "回頭一笑，草帽掛在背後。畫上題 2012.12.8。"
+    },
+    {
+      "id": "ace",
+      "title": "火拳艾斯",
+      "artist": "CT",
+      "year": "2012",
+      "medium": "綠色麥克筆、鉛筆",
+      "note": "只用一支綠筆，陰影留給鉛筆。"
+    },
+    {
+      "id": "luffy-pencil",
+      "title": "抱胸的魯夫",
+      "artist": "",
+      "year": "2008 以前",
+      "medium": "鉛筆",
+      "note": "草帽太大，畫紙裝不下。"
+    },
+    {
+      "id": "general",
+      "title": "持槍武將",
+      "artist": "喬",
+      "year": "2006",
+      "medium": "鉛筆",
+      "note": "披風往右甩，長槍往右下刺。畫上題 2006.4.27。"
+    },
+    {
+      "id": "just-for-you",
+      "title": "Just for you",
+      "artist": "",
+      "year": "約 2009",
+      "medium": "色鉛筆、原子筆",
+      "note": "卡片上寫著：「妳的笑容就像日正當中的太陽…讓我睜不開眼了啊！」"
+    },
+    {
+      "id": "groom",
+      "title": "大喜之日",
+      "artist": "",
+      "year": "約 2010",
+      "medium": "墨筆、色鉛筆",
+      "note": "新郎捧著繡球，左邊寫著「今天是我們的大喜之日喔！」"
+    },
+    {
+      "id": "my-show",
+      "title": "It's my show",
+      "artist": "",
+      "year": "約 2010",
+      "medium": "墨筆、色鉛筆",
+      "note": "「B 咖也能出頭天」，七支麥克風都伸向他。"
+    },
+    {
+      "id": "fighting",
+      "title": "Just Fighting!!",
+      "artist": "",
+      "year": "約 2010",
+      "medium": "墨筆、色鉛筆",
+      "note": "一箭射穿國、英、數、自、社，正中靶心。"
+    },
+    {
+      "id": "help",
+      "title": "HELP!!",
+      "artist": "",
+      "year": "約 2010",
+      "medium": "墨筆、色鉛筆",
+      "note": "地球張口咬人，戴墨鏡的太陽只說了「活該」。"
+    },
+    {
+      "id": "dream-head",
+      "title": "Dream",
+      "artist": "",
+      "year": "約 2010",
+      "medium": "墨筆、色鉛筆",
+      "note": "頭髮裡塞滿了小東西，左邊整片都空著。"
+    },
+    {
+      "id": "redhead",
+      "title": "紅髮側臉",
+      "artist": "",
+      "year": "約 2015",
+      "medium": "麥克筆",
+      "note": "只用紅、黃兩支筆，線條停不下來。"
+    },
+    {
+      "id": "seasons-back",
+      "title": "四季紙盒：秋與冬",
+      "artist": "",
+      "year": "約 2009",
+      "medium": "紙雕，照片",
+      "note": "同一個盒子的另一面：秋天的樹是橘色的，轉角就是下雪的夜。"
+    },
+    {
+      "id": "dream",
+      "title": "DREAM",
+      "artist": "",
+      "year": "約 2011",
+      "medium": "油性粉彩",
+      "note": "眼睛、火球、幼苗和方格全擠在一起，右上角卻是空的。"
+    },
+    {
+      "id": "nap",
+      "title": "躺著的貓",
+      "artist": "Chiao",
+      "year": "約 2014",
+      "medium": "油性粉彩",
+      "note": "貓橫躺著看你，鬍鬚是最後才刮上去的白線。"
+    },
+    {
+      "id": "green-field",
+      "title": "草地前的西裝",
+      "artist": "Chiao",
+      "year": "2014",
+      "medium": "油性粉彩",
+      "note": "背景的綠一直滲到臉的邊緣。畫上題 2014.1.16。"
+    },
+    {
+      "id": "railway",
+      "title": "鐵道",
+      "artist": "Chiao",
+      "year": "2014",
+      "medium": "墨筆、麥克筆",
+      "note": "所有的線都往遠方的城市跑，只有一個人站著。畫上題 2014.8.16。"
+    },
+    {
+      "id": "shuttle",
+      "title": "太空梭",
+      "artist": "Chiao",
+      "year": "2015",
+      "medium": "麥克筆",
+      "note": "黑色是一筆筆塗滿的，火焰則是沒塗到的白紙。"
+    },
+    {
+      "id": "guandi",
+      "title": "關公像",
+      "artist": "",
+      "year": "約 2014",
+      "medium": "墨筆",
+      "note": "鬍子往旁邊一撥，衣服上還盤著好幾條龍。"
+    },
+    {
+      "id": "law",
+      "title": "托拉法爾加・羅",
+      "artist": "喬",
+      "year": "2015",
+      "medium": "墨筆、麥克筆",
+      "note": "帽子上的斑點、背後的漩渦，全是灰階。畫上題 2015.11.6。"
+    },
+    {
+      "id": "swat",
+      "title": "攻堅",
+      "artist": "Chiao",
+      "year": "2015",
+      "medium": "墨筆",
+      "note": "三把槍指著同一邊，只有最前面的人在大叫。畫上題 2015.8.11。"
+    },
+    {
+      "id": "birthday-cat",
+      "title": "生日貓",
+      "artist": "Chiao",
+      "year": "2014",
+      "medium": "麥克筆",
+      "note": "署名寫著「From Chiao’s grandmother’s grandaughter’s studio」。"
+    },
+    {
+      "id": "father",
+      "title": "父親節快樂",
+      "artist": "",
+      "year": "約 2015",
+      "medium": "麥克筆",
+      "note": "頭比身體還大，每一條皺紋都沒放過。"
+    },
+    {
+      "id": "kaohsiung",
+      "title": "天祐高雄",
+      "artist": "Chiao",
+      "year": "2014",
+      "medium": "數位繪圖",
+      "note": "台灣流著眼淚，南邊紅了一塊。畫上題 14.8.1。"
+    },
+    {
+      "id": "zoo",
+      "title": "TAIPEI ZOO",
+      "artist": "",
+      "year": "約 2014",
+      "medium": "數位繪圖",
+      "note": "大象、黑熊和鴿子，中間那隻最黑。"
+    },
+    {
+      "id": "gladiator",
+      "title": "戰士與守衛",
+      "artist": "喬",
+      "year": "約 2015",
+      "medium": "數位繪圖",
+      "note": "只有他一個人看得清楚臉，其他人不是戴頭盔就是模糊的。"
+    },
+    {
+      "id": "sword",
+      "title": "舉劍",
+      "artist": "喬",
+      "year": "約 2015",
+      "medium": "數位繪圖",
+      "note": "全黑與全白，中間沒有灰色。"
+    },
+    {
+      "id": "embers",
+      "title": "火星",
+      "artist": "",
+      "year": "約 2015",
+      "medium": "數位繪圖",
+      "note": "光從左邊來，火星在暗處飄。"
+    },
+    {
+      "id": "robot",
+      "title": "機械側臉",
+      "artist": "",
+      "year": "約 2014",
+      "medium": "數位繪圖",
+      "note": "臉是一張白色面具，後面全是電路。"
+    },
+    {
+      "id": "program",
+      "title": "節目單",
+      "artist": "",
+      "year": "約 2014",
+      "medium": "數位繪圖",
+      "note": "右邊列著九部電影，左邊是擠在一起的主角們。"
+    },
+    {
+      "id": "glasses",
+      "title": "戴眼鏡的人",
+      "artist": "Chiao",
+      "year": "約 2013",
+      "medium": "數位繪圖",
+      "note": "西裝只塗了一層灰，重點都在眼鏡後面。"
+    },
+    {
+      "id": "scarf",
+      "title": "領巾",
+      "artist": "Chiao",
+      "year": "2015",
+      "medium": "數位繪圖",
+      "note": "用水墨一樣的灰堆出一張疲倦的臉。畫上題 2015.10.18。"
+    },
+    {
+      "id": "dessert",
+      "title": "一口甜點",
+      "artist": "Joe",
+      "year": "2014",
+      "medium": "數位繪圖",
+      "note": "湯匙還在嘴邊，背景像打翻了的顏料。畫上題 2014.11。"
+    },
+    {
+      "id": "postman-study",
+      "title": "郵差：草稿",
+      "artist": "",
+      "year": "約 2016",
+      "medium": "數位繪圖",
+      "note": "第二展廳那張〈郵差〉的前一版，還沒有天空和鴿子。"
     }
   ]
 }

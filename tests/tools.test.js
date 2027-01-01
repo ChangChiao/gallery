@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { lampLight } from '../scripts/lib/light.js';
+import { ambientLight, lampLight } from '../scripts/lib/light.js';
 import { chineseNumber, formatScene } from '../scripts/lib/project.js';
 import { extentOf, freeSpaces, lampsFor, positionIn, tourIndex } from '../scripts/lib/walls.js';
 
@@ -46,9 +46,15 @@ test('a lamp lights the wall it points at and nothing outside its cone', () => {
   assert.equal(lampLight(lamp, 2, false, lamp.t, 0, 1), null);
 });
 
+test('the later rooms get light from their own ceiling strips, less of it in the corners', () => {
+  const at = (x, z) => ambientLight(scene.strips, [x, 0, z], 1, 1)[0];
+  assert.ok(at(-18.4, 0) > 0.2 && at(-18.4, 0) < 0.5);
+  assert.ok(at(-22.2, -6.9) < at(-18.4, 0) / 2);
+});
+
 test('light map areas do not overlap, apart from the shared ones of the original bake', () => {
   const added = new Set(scene.works.filter((w) => w.added).map((w) => w.id));
-  for (const a of scene.charts.filter((c) => added.has(c.work))) {
+  for (const a of scene.charts.filter((c) => c.added || added.has(c.work))) {
     assert.ok(a.uv[0] + a.uv[2] < scene.atlas && a.uv[1] + a.uv[3] < scene.atlas);
     for (const b of scene.charts) {
       if (a === b) continue;

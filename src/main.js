@@ -103,7 +103,9 @@ async function start(renderer) {
   const updatePlan = () => ui.updatePlan(visitor.me, visitor.last);
   const setDrawer = (open) => {
     ui.setDrawer(open);
-    if (open) updatePlan();
+    if (!open) return;
+    updatePlan();
+    ui.centrePlan();
   };
 
   const actions = {

@@ -13,10 +13,9 @@ export function buildFloor({ scene, renderer, charts, materials, texture }) {
   const toMirror = new THREE.Matrix4(); // world position -> reflection image
   const mirrorCamera = new THREE.PerspectiveCamera();
 
-  const c = charts.floor;
   const mesh = addStatic(
     scene,
-    charts.quads([[c, c.u0, c.u1, c.v0, c.v1]]),
+    charts.quads(charts.floors.flatMap(charts.pieces)),
     materials.shader(
       { uT: { value: texture }, uR: { value: target.texture }, uP: { value: toMirror } },
       /* glsl */ `uniform sampler2D uT,uR;
